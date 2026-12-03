@@ -122,7 +122,3 @@ nltk.download("stopwords")
 * **NLP:** NLTK (`PorterStemmer`, `stopwords`), Regular Expressions (`re`)
 * **Machine Learning:** Scikit-learn (`CountVectorizer`, `LogisticRegression`, `MultinomialNB`, `RandomForestClassifier`)
 * **Frontend & Visualization:** Gradio, Matplotlib
-
-```
-
-```
